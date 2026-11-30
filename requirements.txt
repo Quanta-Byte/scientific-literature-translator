@@ -1,0 +1,6 @@
+# Preserve an available compatible runtime; do not upgrade unnecessarily.
+# Verified: PyMuPDF 2.2 / MuPDF 1.28.6 on Python 3.12.14 and 3.13.5;
+# Poppler 26.09.0 used for the pdftotext-engine checks.
+pymupdf>=1.24,<3
+# System fallback (not pip): pdftotext + pdfinfo; pdftoppm for previews.
+# Optional OCR (not pip): tesseract with eng (+ chi_sim for Chinese scans).

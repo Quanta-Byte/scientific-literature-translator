@@ -1,0 +1,39 @@
+{
+  "case_id": "example-translation-01",
+  "source": "sample_paper.md",
+  "source_lang": "en",
+  "target_lang": "zh",
+  "glossary": [
+    {
+      "source_term": "Adaptive Sparse Attention",
+      "locked_target": "自适应稀疏注意力"
+    },
+    {
+      "source_term": "ASA",
+      "locked_target": "ASA",
+      "do_not_translate": true
+    }
+  ],
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"type": "string"},
+      "bilingual_paragraphs": {"type": "array"},
+      "translated_text": {"type": "string"},
+      "glossary": {"type": "array"},
+      "audit_summary": {"type": "object"},
+      "manual_review_checklist": {"type": "array"},
+      "evidence": {"type": "array"}
+    },
+    "required": [
+      "case_id",
+      "status",
+      "bilingual_paragraphs",
+      "translated_text",
+      "glossary",
+      "audit_summary",
+      "evidence"
+    ]
+  }
+}
